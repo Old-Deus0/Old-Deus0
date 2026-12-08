@@ -98,7 +98,7 @@ const johan = {
 <tr>
 <td width="50%" valign="top">
 
-### 🚀 [Nombre del Proyecto 1](https://github.com/Old-Deus0/NOMBRE-REPO-1)
+### 🚀 [Proyectos Universitarios]([https://github.com/Old-Deus0/NOMBRE-REPO-1](https://github.com/Old-Deus0/Universidad))
 Breve descripción de lo que hace el proyecto y qué problema resuelve.
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
